@@ -1,0 +1,48 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+canvas {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+/* TEXT OVERLAY */
+#title-overlay {
+  position: fixed;
+  top: 40px;
+  left: 40px;
+  color: #ffffff;
+  pointer-events: none;
+  z-index: 10;
+}
+
+#title-overlay h1 {
+  margin: 0;
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
+
+#title-overlay h2 {
+  margin-top: 5px;
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+/* Typewriter cursor */
+#typewriter::after {
+  content: "|";
+  animation: blink 0.7s infinite;
+  opacity: 1;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  50.01%, 100% { opacity: 0; }
+}
